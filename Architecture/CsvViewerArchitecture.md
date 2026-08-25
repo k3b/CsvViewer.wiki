@@ -2,10 +2,10 @@
 
 The App consists of 4 different layers :
 
-* CsvViewerAndroid has all the android specific gui code
-* CsvViewerSwing - The Desktop  App for Windows, Apple, Linux (as proove of concept for portable code)
-* CsvModelLib is android independent code that is used by Android/Swing/JUnittest 
-* automatic JUnitTests
+* **CsvViewerAndroid** has all the android specific gui code
+* **CsvViewerSwing** has all the "Desktop  App" specific gui code for Windows, Apple, Linux (as proove of concept for portable code)
+* **CsvModelLib** is android independent code that is used by Android/Swing/JUnittest 
+* automatic **JUnitTests**
 
 ![[CsvViewerArchitecture.png]]
 
@@ -13,15 +13,15 @@ The App consists of 4 different layers :
 
 This module has all android specific code (Activity, String-Resources, Menü, ....) and delegates as much as possible code to android independant CsvModelLib
 
-There are different versions of the App for different Android versions.
-* Android5 (aka Lollipop or MinSdk21) 
-* Android6 (aka Marshmallow or MinSdk23)
-* Android7 (aka Nougat or MinSdk24)
-* Android10 (QuinceTart orMinSdk29)
-
+Currently each CsvViewerAndroid release has 4 different apk versions (aka "flavors") optimized for different Android versions.
+* minSdk29 is optimized for Android-10 ('Q') and later: it does not run on Android-9 and earlier.  
+* minSdk24 is optimized for Android-7 ('Nougat') and later: it does not run on Android-6 and earlier.  
+* minSdk23 is optimized for Android-6 ('Marshmallow') and later: it does not run on Android-5 and earlier.  
+* minSdk21 is optimized for Android-5 ('Lollipop') and later; Contains a known vulnerability : it does not run on Android-4.4 and earlier.
+  
 The only difference between the Android versions are the external libversions that the App is linked to. Old Libs may contain more bugs/Vulnerabilities and/or less Features. But newer lib versions may not be compatible with older android Version. 
 
-The Android5 App will run on a Android10 device but may contain more vulnerabilities than the Android10 Version.
+The Android5 App will run on a Android10 device but may contain more bugs/vulnerabilities than the Android10 Version.
 
 All lib Version dependencies are encapsulated in gradle/libs.versions.toml
 

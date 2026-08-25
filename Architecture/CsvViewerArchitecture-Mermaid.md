@@ -9,10 +9,10 @@ flowchart LR
 
     subgraph Android["CsvViewer Android"]
         direction LR
-        A5["Android 5"]
-        A6["Android 6"]
-        A7["Android 7"]
-        A10["Android 10"]
+        A5["Android 5<br/>Lollipop minSdk21"]
+        A6["Android 6<br/>Marshmallow minSdk23"]
+        A7["Android 7<br/>Nougat minSdk24"]
+        A10["Android 10<br/>Q minSdk29"]
     end
 
     subgraph CsvModelLib["CsvModelLib"]
