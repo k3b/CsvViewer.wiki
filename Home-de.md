@@ -33,6 +33,7 @@ Android App zum anzeigen/sortieren/auffinden von CSV Daten in einer Table.
   * Zahlen (Integer/Long)
   * (Noch nicht implementiert): Dezimalzahlen (Double)
   * String, wenn kein anderer Typ erkannt wird
+* Displays CSV-Data with Action 'SEND', 'SENDTO' and 'VIEW' with mimeTypes 'text/csv', 'text/comma-separated-values' and 'application/vnd.ms-excel'.
 
 ## Anforderungen
 * MinSdk = 21 = Lollipop (oder höher)
